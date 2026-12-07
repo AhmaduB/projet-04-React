@@ -10,7 +10,7 @@ export default function TaskFilter ({filtre, onChangeFiltre, restantes}){
                 {
                     options.map((opt) => (
                         <button key={opt.key} type="button" onClick={()=> onChangeFiltre(opt.key)}
-                        className={`btn rounded-pill px-3 ${filtre === opt.key ? "btn-primary": "btn-light"}`}>{opt.label}</button>
+                        className={`btn rounded-pill px-3 ${filtre === opt.key ? "btn-primary" : "btn-light"}`}>{opt.label}</button>
                     ))
                 }
             </div>
